@@ -1,0 +1,18 @@
+2026-02-05T12:00:00Z 192.168.1.10 "GET /" 200 1024
+2026-02-05T12:01:00Z 10.0.0.5 "POST /api/login" 401 512
+2026-02-05T12:05:00Z 192.168.1.10 "GET /api/data" 200 2048
+2026-02-05T13:00:00Z 203.0.113.5 "GET /status" 500 64
+2025-01-12 09:15:01 INFO auth: User login successful user_id=1024
+2025-01-12 09:15:03 INFO network: Connection established to server 10.0.0.1
+2025-01-12 09:15:05 WARN network: Packet loss detected on interface eth0
+2025-01-12 09:15:07 INFO db: Query executed in 120ms
+2025-01-12 09:15:10 ERROR auth: Invalid password attempt user_id=2048
+2025-01-12 09:15:12 INFO auth: User logout user_id=1024
+2025-01-12 09:16:01 INFO network: Connection established to server 10.0.0.2
+2025-01-12 09:16:05 WARN db: Slow query detected duration=980ms
+2025-01-12 09:16:08 ERROR network: Connection timeout to server 10.0.0.3
+2025-01-12 09:16:12 INFO system: Health check passed
+2025-01-12 09:16:15 ERROR system: Disk usage exceeded threshold 92%
+2025-01-12 09:16:18 INFO auth: User login successful user_id=4096
+2025-01-12 09:16:21 WARN auth: Multiple failed login attempts detected user_id=2048
+2025-01-12 09:16:25 INFO db: Backup completed successfully
